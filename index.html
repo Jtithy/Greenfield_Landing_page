@@ -11,12 +11,37 @@
     <meta name="theme-color" content="#198754" />
     <link rel="icon" type="image/png" href="assets/images/logo.png" />
 
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Public+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="assets/css/style.css" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
     <!-- HEADER & NAVBAR -->
     <header>
+      <div class="utility">
+        <div class="wrap">
+          <p style="margin: 0">Admission open for the new session</p>
+          <ul>
+            <li><a href="#admission">Inquire</a></li>
+            <li><a href="#calendar">Academic calendar</a></li>
+            <li class="has-sub">
+              <button type="button" aria-expanded="false" aria-haspopup="true">
+                Our portals
+              </button>
+              <ul class="sub">
+                <li><a href="#portals">Parent portal</a></li>
+                <li><a href="#portals">Student portal</a></li>
+                <li><a href="#portals">Staff portal</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
       <nav aria-label="Main Navigation">
         <div class="nav-logo">
           <a href="#home">
@@ -29,7 +54,6 @@
             <span>Greenfield School</span>
           </a>
         </div>
-
         <button
           class="nav-toggle"
           type="button"
@@ -39,19 +63,58 @@
         >
           <span></span>
         </button>
-
         <ul class="nav-links" id="nav-menu">
           <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#academics">Academics</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#facilities">Facilities</a></li>
+          <li class="has-sub">
+            <button type="button" aria-expanded="false" aria-haspopup="true">
+              About
+            </button>
+            <ul class="sub">
+              <li><a href="#about">About us</a></li>
+              <li><a href="#profile">School profile</a></li>
+              <li><a href="#achievements">School achievements</a></li>
+              <li><a href="#why-choose-us">Why Greenfield</a></li>
+            </ul>
+          </li>
+          <li class="has-sub">
+            <button type="button" aria-expanded="false" aria-haspopup="true">
+              Academics
+            </button>
+            <ul class="sub">
+              <li><a href="#academics">Programs</a></li>
+              <li><a href="#calendar">Academic calendar</a></li>
+              <li><a href="#results">Results</a></li>
+              <li><a href="#jsc">JSC success rate</a></li>
+              <li><a href="#teaching-approach">Teaching approach</a></li>
+            </ul>
+          </li>
+          <li class="has-sub">
+            <button type="button" aria-expanded="false" aria-haspopup="true">
+              School life
+            </button>
+            <ul class="sub">
+              <li><a href="#facilities">Facilities</a></li>
+              <li><a href="#activities">Activities</a></li>
+              <li><a href="#competitions">Competitions</a></li>
+              <li><a href="#student-care">Student care</a></li>
+              <li><a href="#events-gallery">Events &amp; gallery</a></li>
+            </ul>
+          </li>
+          <li class="has-sub">
+            <button type="button" aria-expanded="false" aria-haspopup="true">
+              Community
+            </button>
+            <ul class="sub">
+              <li><a href="#portals">Portals</a></li>
+              <li><a href="#parents-corner">Parent corner</a></li>
+              <li><a href="#notice-board">Notice board</a></li>
+              <li><a href="#testimonials">Parent voices</a></li>
+            </ul>
+          </li>
+          <li><a href="#policies">Policies</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
-
-        <div class="nav-cta">
-          <a href="#admission">Apply for Admission</a>
-        </div>
+        <div class="nav-cta"><a href="#admission">Apply for admission</a></div>
       </nav>
     </header>
 
@@ -82,6 +145,26 @@
           />
         </div>
       </section>
+
+      <div class="quick">
+        <a href="#calendar"
+          ><strong>Academic calendar</strong>Terms, exams, holidays</a
+        >
+        <a href="#results"><strong>Results</strong>Exam results and reports</a>
+        <a href="#portals"><strong>Portals</strong>Parents, students, staff</a>
+        <a href="#competitions"
+          ><strong>Competitions</strong>Enter this season</a
+        >
+        <a href="#policies"><strong>Policies</strong>Rules and guidelines</a>
+      </div>
+
+      <!-- TODO: replace the sample figures below with real ones, or delete this band -->
+      <div class="numbers" aria-label="Greenfield at a glance">
+        <p><b>KG–5</b><span>Classes offered</span></p>
+        <p><b>25</b><span>Students per class (maximum)</span></p>
+        <p><b>1:15</b><span>Teacher–student ratio</span></p>
+        <p><b>6</b><span>Co-curricular programs</span></p>
+      </div>
 
       <!-- ABOUT OUR SCHOOL -->
       <section id="about">
@@ -123,6 +206,98 @@
 
             <a href="#contact">Learn More</a>
           </div>
+        </div>
+      </section>
+
+      <!-- SCHOOL PROFILE -->
+      <section id="profile">
+        <div class="section-heading">
+          <p>At a glance</p>
+          <h2>School Profile</h2>
+          <p>The key facts about Greenfield School in one place.</p>
+        </div>
+        <p class="sample-note">
+          Sample details &mdash; replace with the school's real information,
+          then delete this note.
+        </p>
+        <div class="profile">
+          <dl>
+            <div>
+              <dt>School name</dt>
+              <dd>Greenfield School</dd>
+            </div>
+            <div>
+              <dt>Established</dt>
+              <dd>[Year]</dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>Dhaka, Bangladesh</dd>
+            </div>
+            <div>
+              <dt>Classes</dt>
+              <dd>Kindergarten to Class 5</dd>
+            </div>
+            <div>
+              <dt>Medium</dt>
+              <dd>[Bangla / English]</dd>
+            </div>
+            <div>
+              <dt>Curriculum</dt>
+              <dd>National Curriculum of Bangladesh</dd>
+            </div>
+            <div>
+              <dt>School hours</dt>
+              <dd>Sunday&ndash;Thursday, 8:00 AM&ndash;2:00 PM</dd>
+            </div>
+          </dl>
+          <div>
+            <h3>Our mission</h3>
+            <p>
+              To give every child a strong academic foundation in a safe, caring
+              environment, and to help them grow into confident, responsible and
+              creative learners.
+            </p>
+            <h3>Our vision</h3>
+            <p>
+              A school community where children enjoy learning, parents are true
+              partners, and every student leaves ready for the next stage.
+            </p>
+            <p><a href="#contact">Request the full school profile</a></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCHOOL ACHIEVEMENTS -->
+      <section id="achievements">
+        <div class="section-heading">
+          <p>Our proud moments</p>
+          <h2>School Achievements</h2>
+        </div>
+        <p class="sample-note">
+          Sample entries &mdash; replace with real achievements.
+        </p>
+        <div class="ach-grid">
+          <article class="ach-card">
+            <span class="yr">2026</span>
+            <h3>Inter-school Quiz</h3>
+            <p>Our Class 5 team reached the final round.</p>
+          </article>
+          <article class="ach-card">
+            <span class="yr">2025</span>
+            <h3>Art &amp; Drawing Festival</h3>
+            <p>Students won prizes in three age categories.</p>
+          </article>
+          <article class="ach-card">
+            <span class="yr">2025</span>
+            <h3>Annual Sports Meet</h3>
+            <p>Overall runner-up among participating schools.</p>
+          </article>
+          <article class="ach-card">
+            <span class="yr">2024</span>
+            <h3>Clean &amp; Green Campus</h3>
+            <p>Recognised for a student-led tree planting drive.</p>
+          </article>
         </div>
       </section>
 
@@ -284,6 +459,200 @@
               <li>Bangladesh and Global Studies</li>
             </ul>
           </article>
+        </div>
+      </section>
+
+      <!-- ACADEMIC CALENDAR -->
+      <section id="calendar">
+        <div class="section-heading">
+          <p>Plan the year</p>
+          <h2>Academic Calendar</h2>
+          <p>
+            Terms, examinations, holidays and school events. Select a date with
+            a dot to see what is happening.
+          </p>
+        </div>
+        <p class="sample-note">
+          Sample dates &mdash; confirm against the school's official calendar
+          before publishing.
+        </p>
+        <div class="cal">
+          <div>
+            <div class="cal-head">
+              <h3 id="cal-title" aria-live="polite"></h3>
+              <button type="button" id="cal-prev" aria-label="Previous month">
+                &lsaquo;
+              </button>
+              <button type="button" id="cal-today" class="today">Today</button>
+              <button type="button" id="cal-next" aria-label="Next month">
+                &rsaquo;
+              </button>
+            </div>
+            <div class="cal-grid" id="cal-grid"></div>
+            <ul class="cal-legend">
+              <li><i class="dot t-term"></i>Term</li>
+              <li><i class="dot t-exam"></i>Exam</li>
+              <li><i class="dot t-holiday"></i>Holiday</li>
+              <li><i class="dot t-event"></i>Event</li>
+              <li><i class="dot t-meeting"></i>Parent meeting</li>
+            </ul>
+          </div>
+          <aside class="cal-list" aria-label="Events this month">
+            <h3>This month</h3>
+            <ul id="cal-list"></ul>
+          </aside>
+        </div>
+        <p style="margin-top: 24px">
+          <a class="btn" href="#">Download the full calendar (PDF)</a>
+        </p>
+      </section>
+
+      <!-- RESULTS -->
+      <section id="results">
+        <div class="section-heading">
+          <p>Academic performance</p>
+          <h2>Results</h2>
+          <p>
+            Published results for each examination. Individual report cards are
+            available through the Parent and Student portals.
+          </p>
+        </div>
+        <p class="sample-note">
+          Sample entries &mdash; link each row to the real result file.
+        </p>
+        <div class="results-split">
+          <div class="table-wrap">
+            <table>
+              <caption>
+                Published results
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Examination</th>
+                  <th scope="col">Classes</th>
+                  <th scope="col">Published</th>
+                  <th scope="col">Result</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Annual Examination 2026</td>
+                  <td>KG &ndash; Class 5</td>
+                  <td>To be announced</td>
+                  <td>Coming soon</td>
+                </tr>
+                <tr>
+                  <td>Second Term 2026</td>
+                  <td>KG &ndash; Class 5</td>
+                  <td>September 2026</td>
+                  <td><a href="#">Download PDF</a></td>
+                </tr>
+                <tr>
+                  <td>First Term 2026</td>
+                  <td>KG &ndash; Class 5</td>
+                  <td>May 2026</td>
+                  <td><a href="#">Download PDF</a></td>
+                </tr>
+                <tr>
+                  <td>Annual Examination 2025</td>
+                  <td>KG &ndash; Class 5</td>
+                  <td>December 2025</td>
+                  <td><a href="#">Download PDF</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout">
+            <h3>See your child's report card</h3>
+            <p>
+              Parents and students can view marks, attendance and teacher
+              remarks after signing in.
+            </p>
+            <p><a href="#portals">Go to the portals</a></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- JSC SUCCESS RATE -->
+      <section id="jsc">
+        <div class="section-heading">
+          <p>Board examination record</p>
+          <h2>JSC Success Rate</h2>
+          <p>
+            How our students have performed in the Junior School Certificate
+            examination, year by year.
+          </p>
+        </div>
+        <!-- NOTE: Greenfield currently teaches KG-Class 5, and JSC is a Class 8 exam. Confirm what to show here (alumni results, a PSC record, or remove this section). -->
+        <p class="sample-note">
+          Sample figures &mdash; replace with verified results, or remove this
+          section if it does not apply.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <caption>
+              JSC results by year
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Year</th>
+                <th scope="col">Appeared</th>
+                <th scope="col">Passed</th>
+                <th scope="col">GPA 5.00</th>
+                <th scope="col">Success rate</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2018</td>
+                <td>60</td>
+                <td>59</td>
+                <td>24</td>
+                <td>
+                  <span
+                    class="bar"
+                    style="--w: 98%"
+                    role="img"
+                    aria-label="98 percent"
+                    ><i></i
+                  ></span>
+                  98%
+                </td>
+              </tr>
+              <tr>
+                <td>2017</td>
+                <td>55</td>
+                <td>53</td>
+                <td>20</td>
+                <td>
+                  <span
+                    class="bar"
+                    style="--w: 96%"
+                    role="img"
+                    aria-label="96 percent"
+                    ><i></i
+                  ></span>
+                  96%
+                </td>
+              </tr>
+              <tr>
+                <td>2016</td>
+                <td>52</td>
+                <td>49</td>
+                <td>17</td>
+                <td>
+                  <span
+                    class="bar"
+                    style="--w: 94%"
+                    role="img"
+                    aria-label="94 percent"
+                    ><i></i
+                  ></span>
+                  94%
+                </td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </section>
 
@@ -511,6 +880,75 @@
             />
             <h3>Educational Trips</h3>
             <p>Learning through educational visits and exploration.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- COMPETITIONS -->
+      <section id="competitions">
+        <div class="section-heading">
+          <p>Show what you can do</p>
+          <h2>Competitions</h2>
+          <p>
+            Students can enter these competitions through their class teacher or
+            the school office.
+          </p>
+        </div>
+        <p class="sample-note">
+          Sample competitions and dates &mdash; replace with the real schedule.
+        </p>
+        <div class="comp-grid">
+          <article class="comp-card">
+            <span class="status open">Registration open</span>
+            <h3>Inter-class Quiz</h3>
+            <dl>
+              <dt>Date</dt>
+              <dd>8 September 2027</dd>
+              <dt>Classes</dt>
+              <dd>3 &ndash; 5</dd>
+              <dt>Format</dt>
+              <dd>Team of 3</dd>
+            </dl>
+            <a href="#contact">Register</a>
+          </article>
+          <article class="comp-card">
+            <span class="status open">Registration open</span>
+            <h3>Drawing &amp; Colouring</h3>
+            <dl>
+              <dt>Date</dt>
+              <dd>20 October 2027</dd>
+              <dt>Classes</dt>
+              <dd>KG &ndash; 5</dd>
+              <dt>Format</dt>
+              <dd>Individual</dd>
+            </dl>
+            <a href="#contact">Register</a>
+          </article>
+          <article class="comp-card">
+            <span class="status">Upcoming</span>
+            <h3>Spelling Bee</h3>
+            <dl>
+              <dt>Date</dt>
+              <dd>To be announced</dd>
+              <dt>Classes</dt>
+              <dd>2 &ndash; 5</dd>
+              <dt>Format</dt>
+              <dd>Individual</dd>
+            </dl>
+            <a href="#contact">Ask for details</a>
+          </article>
+          <article class="comp-card">
+            <span class="status">Completed</span>
+            <h3>Annual Sports Day</h3>
+            <dl>
+              <dt>Date</dt>
+              <dd>20 December 2026</dd>
+              <dt>Classes</dt>
+              <dd>KG &ndash; 5</dd>
+              <dt>Format</dt>
+              <dd>House teams</dd>
+            </dl>
+            <a href="#results">See results</a>
           </article>
         </div>
       </section>
@@ -788,6 +1226,52 @@
 
         <a href="#">View Full Gallery</a>
       </section>
+      <!-- PARENT / STUDENT / STAFF PORTALS -->
+      <section id="portals">
+        <div class="section-heading">
+          <p>Sign in</p>
+          <h2>Parent, Student &amp; Staff Portals</h2>
+          <p>
+            Each portal opens the school's secure system. Use the login details
+            the school office gave you.
+          </p>
+        </div>
+        <!-- TODO: point each button's href at the real portal URL -->
+        <div class="portal-grid">
+          <article class="portal-card">
+            <h3>Parent portal</h3>
+            <ul>
+              <li>Attendance and progress</li>
+              <li>Report cards and results</li>
+              <li>Fee statements and payments</li>
+              <li>Messages from teachers</li>
+            </ul>
+            <a class="btn" href="#">Parent login</a>
+          </article>
+          <article class="portal-card">
+            <h3>Student portal</h3>
+            <ul>
+              <li>Class routine and homework</li>
+              <li>Exam schedule and marks</li>
+              <li>Library and notices</li>
+            </ul>
+            <a class="btn" href="#">Student login</a>
+          </article>
+          <article class="portal-card">
+            <h3>Staff portal</h3>
+            <ul>
+              <li>Attendance and mark entry</li>
+              <li>Lesson plans and routines</li>
+              <li>Leave and school circulars</li>
+            </ul>
+            <a class="btn" href="#">Staff login</a>
+          </article>
+        </div>
+        <p style="margin-top: 20px; color: var(--muted)">
+          Forgot your login? Contact the <a href="#contact">school office</a>.
+        </p>
+      </section>
+
       <!-- PARENT & GUARDIAN CORNER -->
       <section id="parents-corner">
         <div class="section-heading">
@@ -876,6 +1360,61 @@
           </article>
         </div>
       </section>
+      <!-- POLICIES -->
+      <section id="policies">
+        <div class="section-heading">
+          <p>How we work together</p>
+          <h2>School Policies</h2>
+          <p>
+            Please read these with your child. Printed copies are available at
+            the school office.
+          </p>
+        </div>
+        <!-- TODO: link each "Download PDF" to the real policy document -->
+        <div class="policy-grid">
+          <article class="policy-card">
+            <h3>Admission policy</h3>
+            <p>Age requirements, documents and how places are offered.</p>
+            <a href="#">Download PDF</a>
+          </article>
+          <article class="policy-card">
+            <h3>Child protection</h3>
+            <p>How we keep every child safe and how to raise a concern.</p>
+            <a href="#">Download PDF</a>
+          </article>
+          <article class="policy-card">
+            <h3>Anti-bullying</h3>
+            <p>What counts as bullying and how the school responds.</p>
+            <a href="#">Download PDF</a>
+          </article>
+          <article class="policy-card">
+            <h3>Attendance &amp; punctuality</h3>
+            <p>School hours, leave requests and late arrival.</p>
+            <a href="#">Download PDF</a>
+          </article>
+          <article class="policy-card">
+            <h3>Fees &amp; refunds</h3>
+            <p>Fee schedule, due dates and refund conditions.</p>
+            <a href="#">Download PDF</a>
+          </article>
+          <article class="policy-card">
+            <h3>Uniform &amp; conduct</h3>
+            <p>Dress code and expected behaviour in school.</p>
+            <a href="#">Download PDF</a>
+          </article>
+          <article class="policy-card">
+            <h3>Mobile &amp; device use</h3>
+            <p>Rules for phones and digital devices on campus.</p>
+            <a href="#">Download PDF</a>
+          </article>
+          <article class="policy-card">
+            <h3>Privacy policy</h3>
+            <p>How the school collects and protects your information.</p>
+            <a href="#">Download PDF</a>
+          </article>
+        </div>
+      </section>
+
       <!-- FAQ -->
       <section id="faq">
         <div class="section-heading">
@@ -1060,7 +1599,11 @@
           <ul>
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About Us</a></li>
+            <li><a href="#profile">School Profile</a></li>
             <li><a href="#academics">Academics</a></li>
+            <li><a href="#calendar">Academic Calendar</a></li>
+            <li><a href="#results">Results</a></li>
+            <li><a href="#portals">Portals</a></li>
             <li><a href="#services">Services</a></li>
             <li><a href="#facilities">Facilities</a></li>
             <li><a href="#admission">Admission</a></li>
@@ -1094,6 +1637,7 @@
           <h3>Important Links</h3>
 
           <ul>
+            <li><a href="#policies">All Policies</a></li>
             <li><a href="#">Privacy Policy</a></li>
             <li><a href="#">Terms & Conditions</a></li>
             <li><a href="#">Admission Policy</a></li>
