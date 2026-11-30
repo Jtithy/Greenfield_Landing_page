@@ -100,7 +100,7 @@ header{
   color:#fff;
   text-decoration:underline
 }
-.utility ul{
+.utility .wrap>ul{
   display:flex;
   gap:20px;
   list-style:none;
@@ -181,8 +181,8 @@ nav{
   box-shadow:0 14px 30px rgba(67,63,80,.14);
   z-index:20
 }
-.utility .sub{
-  left:auto;right:0
+.utility .has-sub{
+  position:relative
 }
 .has-sub.open>.sub{
   display:block
@@ -742,7 +742,7 @@ address{
 .cal-head button{
   width:40px;
   height:40px;
-  
+
   border:1px solid var(--line);
   background:#fff;
   border-radius:4px;
