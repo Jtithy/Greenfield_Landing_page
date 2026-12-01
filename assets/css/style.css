@@ -446,7 +446,83 @@ main>section:nth-of-type(even):not(#home){background:var(--lavender-light)}
   background:#fff;
   border:1px solid var(--line);
   border-top:4px solid var(--lavender);
-  padding:24px
+  border-radius:18px;
+  padding:24px;
+  box-shadow:0 4px 14px rgba(67,63,80,.06);
+  transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease,background-color .3s ease
+}
+
+/* Rounded cards with a smooth hover lift */
+@media (hover:hover) and (pointer:fine){
+  .program-card:hover,
+  .service-card:hover,
+  .reasons-container article:hover,
+  .facilities-container article:hover,
+  .activities-container article:hover,
+  .admission-steps article:hover,
+  .notices-container article:hover,
+  .parent-services article:hover,
+  .testimonial-card:hover,
+  .comp-card:hover,
+  .portal-card:hover,
+  .policy-card:hover,
+  .ach-card:hover,
+  .upcoming-events article:hover,
+  .quick a:hover{
+    transform:translateY(-7px);
+    box-shadow:0 16px 32px rgba(67,63,80,.16);
+    border-color:var(--peach)
+  }
+}
+
+.program-card,.facilities-container article,.activities-container article{
+  border-radius:18px;
+  overflow:hidden
+}
+
+.program-card img,.facilities-container img,.activities-container img{
+  border-radius:14px 14px 0 0
+}
+
+.quick{
+  border-radius:18px;
+  overflow:hidden
+}
+
+.quick a{
+  transition:transform .3s ease,background-color .3s ease,box-shadow .3s ease
+}
+
+.upcoming-events article{
+  border-radius:16px;
+  transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease
+}
+
+.school-gallery figure{
+  border-radius:18px;
+  transition:transform .3s ease,box-shadow .3s ease
+}
+
+.school-gallery img{
+  border-radius:18px
+}
+
+@media (hover:hover) and (pointer:fine){
+  .school-gallery figure:hover{
+    transform:translateY(-6px);
+    box-shadow:0 14px 28px rgba(67,63,80,.18)
+  }
+}
+
+@media (prefers-reduced-motion:reduce){
+  .program-card,.service-card,.reasons-container article,
+  .facilities-container article,.activities-container article,
+  .admission-steps article,.notices-container article,
+  .parent-services article,.testimonial-card,.comp-card,
+  .portal-card,.policy-card,.ach-card,.upcoming-events article,
+  .quick a,.school-gallery figure{
+    transition:none
+  }
 }
 .program-card,.facilities-container article,.activities-container article{
   padding:0 0 22px;
@@ -1134,4 +1210,34 @@ footer a:hover{
   .footer-container{
   grid-template-columns:1fr
 }
+}
+/* Rounded images with hover effects */
+.hero-image img,
+.about-image img,
+.teaching-image img,
+.care-image img {
+    border-radius: 18px;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-radius 0.3s ease;
+}
+
+/* Hover animation for the images */
+@media (hover: hover) and (pointer: fine) {
+    .hero-image img:hover,
+    .about-image img:hover,
+    .teaching-image img:hover,
+    .care-image img:hover {
+        transform: translateY(-8px) scale(1.02);
+        box-shadow: 0 14px 32px rgba(67, 63, 80, 0.22);
+    }
+}
+
+/* Keep image corners rounded */
+.hero-image,
+.about-image,
+.teaching-image,
+.care-image {
+    border-radius: 18px;
 }
