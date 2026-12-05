@@ -60,7 +60,8 @@ a{
   padding:10px 16px;
   background:var(--lavender-deep);
   color:#fff;
-  border-radius:6px
+  border-radius:6px;
+  transition:top 0.3s ease
 }
 .skip-link:focus{top:12px}
 @media (prefers-reduced-motion:reduce){
@@ -538,9 +539,6 @@ main>section:nth-of-type(even):not(#home){background:var(--lavender-light)}
   object-fit:cover;
   margin-bottom:18px
 }
-.program-card img{
-  aspect-ratio:16/10
-}
 .program-card ul,.about-text ul,.teaching-text ul,.care-details ul,.admission-requirements ul{
   padding-left:20px;
   margin:0 0 1em
@@ -647,6 +645,11 @@ form input,form select,form textarea{
 form input:focus,form select:focus,form textarea:focus{
   border-color:var(--lavender-2)
 }
+form input:invalid,
+form select:invalid,
+form textarea:invalid{
+  border-color:var(--peach-d)
+}
 form button[type=submit]{
   margin-top:20px;
   padding:13px 26px;
@@ -660,6 +663,10 @@ form button[type=submit]{
 }
 form button[type=submit]:hover{
   background:var(--lavender-2)
+}
+form button[type=submit]:active{
+  transform:translateY(1px);
+  background:var(--lavender-deep)
 }
 button[disabled]{
   opacity:.7;
@@ -1094,6 +1101,9 @@ tbody tr:nth-child(even){
 .btn:hover{
   background:var(--lavender-2)
 }
+.btn:active{
+  transform:translateY(1px)
+}
 
 /* Profile */
 .profile{
@@ -1152,7 +1162,7 @@ tbody tr:nth-child(even){
 /* ---------- Footer ---------- */
 footer{
   background:var(--lavender-deep);
-  color:#c3d4c9;
+  color:var(--lavender-light);
   padding:64px var(--gutter) 0
 }
 .footer-container{
@@ -1173,7 +1183,7 @@ footer li{
   margin-bottom:8px
 }
 footer a{
-  color:#c3d4c9;
+  color:var(--peach);
   text-decoration:none
 }
 footer a:hover{
@@ -1195,7 +1205,7 @@ footer a:hover{
   flex-wrap:wrap;
   gap:8px;margin-top:48px;
   padding:20px 0;
-  border-top:1px solid #665A79;
+  border-top:1px solid var(--lavender-2);
   font-size:14px
 }
 .footer-bottom p{
@@ -1240,4 +1250,203 @@ footer a:hover{
 .teaching-image,
 .care-image {
     border-radius: 18px;
+}
+
+/* ---------- Print styles ---------- */
+@media print{
+  header,.nav-toggle,.quick,.school-map,footer,.skip-link,
+  .cal-head button,.comp-card a,.portal-card .btn,.policy-card a,.btn,
+  form button[type=submit],.form-status,.hp-field{
+    display:none !important
+  }
+  main>section{
+    background:var(--paper)!important;
+    color:var(--ink)!important
+  }
+  main>section:nth-of-type(even):not(#home){
+    background:var(--paper)!important
+  }
+  h1,h2,h3,h4{
+    color:var(--ink)!important
+  }
+  .section-heading p:first-child,.section-heading p:last-child{
+    color:var(--ink)!important
+  }
+  a{
+    color:var(--ink)!important;
+    text-decoration:underline
+  }
+  .program-card,.service-card,.facilities-container article,
+  .activities-container article,.testimonial-card,.comp-card,
+  .portal-card,.policy-card,.ach-card,.notices-container article{
+    border:1px solid var(--line);
+    break-inside:avoid
+  }
+  table,th,td{
+    border-color:var(--line)!important
+  }
+  .bar{
+    border:1px solid var(--line)
+  }
+  .bar i{
+    background:var(--ink)
+  }
+}
+
+/* ---------- Dark mode ---------- */
+@media (prefers-color-scheme:dark){
+  :root{
+    --ink:#E8E4EE;
+    --muted:#B8AEC8;
+    --line:#3A344A;
+    --paper:#2B2636;
+    --white:#2B2636;
+    --lavender-light:#3A344A
+  }
+  body{
+    background:var(--paper);
+    color:var(--ink)
+  }
+  header{
+    background:var(--paper);
+    box-shadow:0 1px 0 var(--line)
+  }
+  .utility{
+    background:#1A1622;
+    color:#D9CDEA
+  }
+  .utility a,.utility button{
+    color:#D9CDEA
+  }
+  .nav-links>li>a,.nav-links>li>button{
+    color:var(--ink)
+  }
+  .sub{
+    background:var(--paper);
+    border-color:var(--line);
+    border-top-color:var(--peach)
+  }
+  .sub a{
+    color:var(--ink)!important
+  }
+  .sub a:hover{
+    background:var(--lavender-light);
+    color:var(--lavender-2)!important
+  }
+  .nav-cta a{
+    background:var(--lavender);
+    color:var(--lavender-deep)
+  }
+  .nav-toggle{
+    border-color:var(--lavender);
+    color:var(--lavender)
+  }
+  .quick{
+    background:var(--paper);
+    border-color:var(--line);
+    box-shadow:0 18px 40px rgba(0,0,0,.35)
+  }
+  .quick a{
+    color:var(--ink);
+    border-right-color:var(--line)
+  }
+  .quick a:hover{
+    background:var(--lavender-light)
+  }
+  .numbers{
+    background:var(--lavender);
+    color:#fff
+  }
+  main>section:nth-of-type(even):not(#home){
+    background:#231E2C
+  }
+  .sample-note{
+    background:#3A2A24;
+    border-left-color:var(--peach);
+    color:#E8A38C
+  }
+  .program-card,.service-card,.facilities-container article,
+  .activities-container article,.admission-steps article,
+  .notices-container article,.parent-services article,
+  .testimonial-card,.comp-card,.portal-card,.policy-card,.ach-card,
+  .upcoming-events article{
+    background:var(--paper);
+    border-color:var(--line)
+  }
+  .admission-requirements{
+    background:var(--paper);
+    border-color:var(--line);
+    border-left-color:var(--peach)
+  }
+  .admission-form,.contact-form{
+    background:var(--paper);
+    border-color:var(--line)
+  }
+  form label{color:var(--ink)}
+  form input,form select,form textarea{
+    background:var(--paper);
+    border-color:var(--line);
+    color:var(--ink)
+  }
+  form input:focus,form select:focus,form textarea:focus{
+    border-color:var(--lavender-2)
+  }
+  form input:invalid,form select:invalid,form textarea:invalid{
+    border-color:var(--peach-d)
+  }
+  form button[type=submit]{
+    background:var(--lavender);
+    color:#fff
+  }
+  form button[type=submit]:hover{
+    background:var(--lavender-2)
+  }
+  .cal-grid{background:var(--line);border-color:var(--line)}
+  .cal-grid .day{
+    background:var(--paper);
+    color:var(--ink)
+  }
+  .cal-grid .day.off{
+    background:#231E2C;
+    color:#8C7AA0
+  }
+  .cal-grid .day.weekend{
+    background:#332B40
+  }
+  .cal-list{
+    background:var(--paper);
+    border-color:var(--line)
+  }
+  .cal-list li{ border-bottom-color:var(--line) }
+  .cal-list li.sel{ background:var(--lavender-light) }
+  .table-wrap{
+    background:var(--paper);
+    border-color:var(--line)
+  }
+  tbody tr:nth-child(even){
+    background:#231E2C
+  }
+  .bar{ background:var(--line) }
+  .contact-information{
+    background:#1A1622;
+    color:#D9CDEA
+  }
+  .contact-information h3,.contact-information strong{
+    color:#fff
+  }
+  .contact-information a{ color:var(--peach) }
+  .school-map iframe{ background:#000 }
+  footer{
+    background:#1A1622;
+    color:#D9CDEA
+  }
+  footer h2,footer h3{ color:#fff }
+  footer a{ color:var(--peach) }
+  footer a:hover{ color:#FFD0B9 }
+  .footer-bottom{
+    border-top-color:#4A425A
+  }
+  .footer-about img{
+    background:var(--paper)
+  }
 }

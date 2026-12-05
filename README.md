@@ -145,7 +145,7 @@ The website focuses on showcasing the school's educational programs, student dev
 ## 📁 Project Structure
 
 ```text
-Greenfield-School/
+Greenfield_Landing_page/
 │
 ├── index.html
 │
@@ -161,12 +161,14 @@ Greenfield-School/
 │       ├── school-campus.jpg
 │       ├── about-school.jpg
 │       ├── kg.jpg
-│       ├── class-1-2.jpg
-│       ├── class-3-5.jpg
+│       ├── class-1.jpg
+│       ├── class-2.jpg
+│       ├── class-3.jpg
+│       ├── class-4.jpg
+│       ├── class-5.jpg
 │       ├── classroom.jpg
 │       ├── library.jpg
 │       ├── playground.jpg
-│       ├── computer-lab.jpg
 │       ├── safety.jpg
 │       ├── teaching.jpg
 │       ├── sports.jpg
@@ -174,7 +176,9 @@ Greenfield-School/
 │       ├── competition.jpg
 │       ├── educational-trip.jpg
 │       ├── student-care.jpg
-│       └── gallery/
+│       └── gallery-1.jpg
+│
+├── .gitignore
 │
 └── README.md
 ```
